@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Learning</title>
+    <style> 
+        .black{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body class="black">
+   <ul class="language">
+    <li> jvascript</li>
+    <li> cpp</li>
+
+   </ul>
+     
+</body>
+    <script>
+      function addlanguage(lang){
+        const li = document.createElement('li');
+        li.innerHTML = `${lang}`
+        document.querySelector('.language').
+        appendChild(li)
+      }
+      addlanguage("python");
+      addlanguage("java");
+
+    </script>
+</html>

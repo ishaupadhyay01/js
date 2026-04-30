@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartStock Pro</title>
+  <link rel="stylesheet" href="Stock_market_dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>📈 SmartStock Pro</h1>
+  <div>
+    <input type="text" id="symbolInput" placeholder="Enter Stock Symbol (AAPL)">
+    <button id="searchBtn">Search</button>
+    <button id="toggleTheme">🌙</button>
+  </div>
+</header>
+
+<section class="overview">
+  <div id="stockInfo"></div>
+</section>
+
+<section>
+  <canvas id="stockChart"></canvas>
+</section>
+
+<section class="watchlist">
+  <h2>⭐ Watchlist</h2>
+  <ul id="watchlist"></ul>
+</section>3
+
+<section class="portfolio">
+  <h2>💼 Portfolio</h2>
+  <input type="number" id="quantity" placeholder="Quantity">
+  <button id="addPortfolio">Add to Portfolio</button>
+  <div id="portfolioData"></div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="Stock_market_dashboard.js"></script>
+</body>
+</html>
